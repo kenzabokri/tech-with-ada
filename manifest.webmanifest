@@ -1,0 +1,104 @@
+{
+ "id": "/tech-with-ada/",
+ "name": "Tech with Ada",
+ "short_name": "Ada",
+ "description": "Learn computer science and AI in simple English, and remember it: 118 short lessons, exercises in real Python and SQL, moving diagrams, interviews and spaced reviews. Works without the internet.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#ffb400",
+ "theme_color": "#ffffff",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icones/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/masque-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icones/masque-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icones/ecran-1.png",
+   "sizes": "750x1500",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "The plan of the day"
+  },
+  {
+   "src": "icones/ecran-2.png",
+   "sizes": "750x1500",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "An exercise that runs"
+  },
+  {
+   "src": "icones/ecran-3.png",
+   "sizes": "750x1500",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "A moving diagram"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Review my cards",
+   "url": "./#review",
+   "icons": [
+    {
+     "src": "icones/icone-192.png",
+     "sizes": "192x192",
+     "type": "image/png",
+     "purpose": "any"
+    }
+   ]
+  },
+  {
+   "name": "Exercises",
+   "url": "./#ex",
+   "icons": [
+    {
+     "src": "icones/icone-192.png",
+     "sizes": "192x192",
+     "type": "image/png",
+     "purpose": "any"
+    }
+   ]
+  },
+  {
+   "name": "Ask Ada",
+   "url": "./#ask",
+   "icons": [
+    {
+     "src": "icones/icone-192.png",
+     "sizes": "192x192",
+     "type": "image/png",
+     "purpose": "any"
+    }
+   ]
+  }
+ ]
+}
